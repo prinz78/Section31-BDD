@@ -6,7 +6,7 @@ try:
     conn = psycopg2.connect(
         database="sigma",
         user="postgres",
-        password="Meshuggah-78",
+        password="rara",
         host="localhost",
         port='5432'
     )
